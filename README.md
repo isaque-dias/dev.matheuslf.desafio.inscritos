@@ -211,3 +211,7 @@ Respostas comuns:
 
 ## 📄 Licença
 Projeto desenvolvido exclusivamente para o processo seletivo SIS Innov & Tech, não destinado a uso comercial.
+<<<<<<< HEAD
+=======
+
+>>>>>>> 5b42b12 (chore: initial commit)
